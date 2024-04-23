@@ -191,21 +191,21 @@ const MobileMenu = () => {
               Tour Calendar
             </MenuItem>
 
-            <SubMenu label="Company" className={ companyItems.some((item=>item.routePath?.split('/')[1] == pathname.split('/')[1])) ? "menu-active-link":''}>
-              {companyItems.map((item, i) => (
-                <MenuItem
-                  key={i}
-                  onClick={()=>router.push(item.routePath)}
-                  className={
-                    isActiveLink(item.routePath, pathname)
-                      ? "menu-active-link"
-                      : "inactive-menu"
-                  }
-                >
-                  {item.name}
-                </MenuItem>
-              ))}
-            </SubMenu>
+            {/*<SubMenu label="Company" className={ companyItems.some((item=>item.routePath?.split('/')[1] == pathname.split('/')[1])) ? "menu-active-link":''}>*/}
+            {/*  {companyItems.map((item, i) => (*/}
+            {/*    <MenuItem*/}
+            {/*      key={i}*/}
+            {/*      onClick={()=>router.push(item.routePath)}*/}
+            {/*      className={*/}
+            {/*        isActiveLink(item.routePath, pathname)*/}
+            {/*          ? "menu-active-link"*/}
+            {/*          : "inactive-menu"*/}
+            {/*      }*/}
+            {/*    >*/}
+            {/*      {item.name}*/}
+            {/*    </MenuItem>*/}
+            {/*  ))}*/}
+            {/*</SubMenu>*/}
             <SubMenu label="Resources" className={ resourcesItems.some((item=>item.routePath?.split('/')[1] == pathname.split('/')[1])) ? "menu-active-link":''}>
               {resourcesItems.map((item, i) => (
                   <MenuItem

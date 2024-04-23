@@ -110,35 +110,35 @@ const MainMenu = ({ style = "" }) => {
         {/* End Destinatinos  menu */}
 
 
-        <li className={pathname === "/joint-trek" ? "current" : ""}>
+        <li className={pathname === "/tour-calendar" ? "current" : ""}>
           <Link href={"/tour-calendar"}>Tour Calendar</Link>
 
 
         </li>
         {/* End blogIems */}
 
-        <li
-            className={`${
-                isActiveParentChaild(companyItems, pathname) ? "current" : ""
-            } menu-item-has-children`}
-        >
-          <Link href={"/about"}>
-            <span className="mr-10">Company</span>
-            <i className="icon icon-chevron-sm-down"/>
-          </Link>
-          <ul className="subnav">
-            {companyItems.map((menu, i) => (
-                <li
-                    key={i}
-                    className={
-                      isActiveLink(menu.routePath, pathname) ? "current" : ""
-                    }
-                >
-                  <Link href={menu.routePath}>{menu.name}</Link>
-                </li>
-            ))}
-          </ul>
-        </li>
+        {/*<li*/}
+        {/*    className={`${*/}
+        {/*        isActiveParentChaild(companyItems, pathname) ? "current" : ""*/}
+        {/*    } menu-item-has-children`}*/}
+        {/*>*/}
+        {/*  <Link href={"/about"}>*/}
+        {/*    <span className="mr-10">Company</span>*/}
+        {/*    <i className="icon icon-chevron-sm-down"/>*/}
+        {/*  </Link>*/}
+        {/*  <ul className="subnav">*/}
+        {/*    {companyItems.map((menu, i) => (*/}
+        {/*        <li*/}
+        {/*            key={i}*/}
+        {/*            className={*/}
+        {/*              isActiveLink(menu.routePath, pathname) ? "current" : ""*/}
+        {/*            }*/}
+        {/*        >*/}
+        {/*          <Link href={menu.routePath}>{menu.name}</Link>*/}
+        {/*        </li>*/}
+        {/*    ))}*/}
+        {/*  </ul>*/}
+        {/*</li>*/}
         <li
             className={`${
                 isActiveParentChaild(resourcesItems, pathname) ? "current" : ""
