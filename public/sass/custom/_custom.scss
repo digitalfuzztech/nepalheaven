@@ -675,6 +675,20 @@ background-color: $main-color-8;
     font-size: 8px !important;
 }
 
-.justify-start-md{
+.custom-mobile-view-cta{
+    @media screen and (max-width:1200px){
+        .container .row{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center !important;
+            .icon-newsletter{
+                text-align: center;
+            }
+            .center-text-full{
+                text-align: center;
+            }
+        }
 
+    }
 }
