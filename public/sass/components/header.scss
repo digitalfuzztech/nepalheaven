@@ -18,6 +18,7 @@
 
   @include media-below(md) {
     height: 80px;
+    position: sticky;
   }
 
   &.-fixed {

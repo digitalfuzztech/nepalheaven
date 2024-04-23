@@ -56,7 +56,7 @@ const Header1 = () => {
                 </div>
               <div className="header__container px-30 sm:px-20">
 
-                <div className="">
+                <div className="mt-20">
 
                   <div className="d-flex items-center justify-between">
                     <div className="">

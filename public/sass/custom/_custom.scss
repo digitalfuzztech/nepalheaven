@@ -420,6 +420,9 @@ border: 1px solid $main-color-2;
     background-position: bottom;
     background-repeat:no-repeat ;
     width: 100%;
+    @media screen and (max-width: 576px){
+        background: $main-color-1;
+    }
 }
 .footer-logo-contact{
     background: $main-color-7;
@@ -576,6 +579,11 @@ border: 1px solid $main-color-2;
 
 .mt-minus-60{
     margin-top: -60px;
+    @media screen and (max-width:576px){
+    margin-top: 10px;
+        justify-content: center;
+        text-align: center;
+    }
 }
 .bg-main-color{
     background-color: $main-color-6 ;
@@ -665,4 +673,8 @@ background-color: $main-color-8;
     background: $main-color-4;
     height: 3px;
     font-size: 8px !important;
+}
+
+.justify-start-md{
+
 }

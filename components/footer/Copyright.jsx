@@ -2,7 +2,7 @@ import Social from "../common/social/Social";
 
 const Copyright = () => {
   return (
-    <div className="row justify-between items-center y-gap-10">
+    <div className="row justify-between md:justify-center items-center y-gap-10">
       <div className="col-auto">
         <div className="row x-gap-30 y-gap-10">
           <div className="col-auto">
@@ -20,8 +20,8 @@ const Copyright = () => {
             </div>
           </div>
           {/* End .col */}
-          <div className="col-auto">
-            <div className="d-flex x-gap-15">
+          <div className="col-md-auto">
+            <div className="d-flex x-gap-15 justify-content-center justify-content-md-start">
               <a href="#">Privacy</a>
               <a href="#">Terms</a>
               <a href="#">Site Map</a>
