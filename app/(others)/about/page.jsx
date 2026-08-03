@@ -43,7 +43,7 @@ const About = () => {
           <div className="row justify-center text-center">
             <div className="col-xl-6 col-lg-8 col-md-10">
               <h1 className="text-50 md:text-25 fw-600 text-white">
-                About NepalHaven.com
+                About NepalHeaven.com
               </h1>
               <div className="text-white">
                 Your trusted companion for quick,easy and safe booking

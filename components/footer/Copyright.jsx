@@ -14,7 +14,7 @@ const Copyright = () => {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Nepal Haven ||
+                Nepal Heaven ||
               </a>
               All rights reserved.
             </div>
@@ -38,7 +38,7 @@ const Copyright = () => {
           <div className="col-auto">
             <div className="d-flex items-center">
               <div className="d-flex items-center text-14 fw-500 text-white mr-10">
-                <span>Developed by <a href="https://www.itbha.com" className="fw-700" target="_blank">Itbha International Pvt. Ltd.</a> </span>
+                <span>Developed by <a href="https://www.blitzelement.com" className="fw-700" target="_blank">Blitz Elements Pvt. Ltd.</a> </span>
               </div>
             </div>
           </div>

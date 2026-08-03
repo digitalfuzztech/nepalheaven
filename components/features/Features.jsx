@@ -18,7 +18,7 @@ const Features = () => {
                                             <i className="icon-arrow-right mt-10"></i>
                                         </div>
                                         <p>
-                                            NepalHaven believes in giving back to the communities that surround and
+                                            NepalHeaven believes in giving back to the communities that surround and
                                             support tourism in Nepal. We provide logistical support and, if needed, cash
                                             donations to the projects of Demo Nepal (a local NGO).
                                         </p>
@@ -29,7 +29,7 @@ const Features = () => {
                                             <i className="icon-arrow-right mt-10"></i>
                                         </div>
                                         <p>
-                                            Demo Nepal and Nepal Haven work together to plan volunteer
+                                            Demo Nepal and NepalHeaven work together to plan volunteer
                                             programs that will bring in foreign volunteers and make use of their
                                             enthusiasm, time, and talents in a variety of projects.
                                         </p>
@@ -53,7 +53,7 @@ const Features = () => {
                                         </div>
 
                                         <p>
-                                            NepalHaven believes in giving back to the communities that surround and
+                                            NepalHeaven believes in giving back to the communities that surround and
                                             support tourism in Nepal. We provide logistical support and, if needed, cash
                                             donations to the projects of Demo Nepal (a local NGO).
                                         </p>

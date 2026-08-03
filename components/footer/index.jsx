@@ -17,7 +17,7 @@ const index = () => {
                                   <div className="col-lg-4 col-xl-4 ">
                                       <div className="footer-logo-contact">
                                           <div className="">
-                                              <img src="/img/general/logo-light.svg" alt="image" className="w-50"/>
+                                              <img src="/img/general/logo-light.png" alt="image" className="w-50"/>
 
 
                                           </div>

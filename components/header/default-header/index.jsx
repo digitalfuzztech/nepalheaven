@@ -41,7 +41,7 @@ const Header1 = () => {
                         <a className="topbar-mail d-flex align-items-center gap-2" href="#">
                             <Image src={MailIcon} width="20" height="20" alt="mailicon"/>
                             <span className="topbar-content">
-                  info@nepalhaven.com
+                  info@nepalheaven.com
                 </span>
                         </a>
                     </div>
@@ -61,8 +61,8 @@ const Header1 = () => {
                   <div className="d-flex items-center justify-between">
                     <div className="">
                       <Link href="/" className="header-logo mr-20">
-                        <img src="/img/general/logo-dark.svg" alt="logo icon" width="300px"/>
-                        <img src="/img/general/logo-dark.svg" alt="logo icon" width="300px"/>
+                        <img src="/img/general/logo-dark2.png" alt="logo icon" width="100px"/>
+                        <img src="/img/general/logo-dark2.png" alt="logo icon" width="100px"/>
                       </Link>
                       {/* End logo */}
 
